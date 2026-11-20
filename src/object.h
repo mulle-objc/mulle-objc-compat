@@ -67,7 +67,7 @@ static inline Class   object_setClass( id obj, Class cls)
    if( ! obj)
       return( Nil);
 
-   old = object_getClass( obj);
+   old = (Class) __mulle_objc_object_get_isa( obj);
    _mulle_objc_object_set_isa( obj, (struct _mulle_objc_class *) cls);
    return( old);
 }
