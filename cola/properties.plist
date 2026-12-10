@@ -10,6 +10,7 @@
       repo="mulle-objc-compat";
       homepage="https://github.com/mulle-objc/mulle-objc-compat";
       license="UNLICENSED";
+      version="0.21.8";
    };
    dependencies =
    (

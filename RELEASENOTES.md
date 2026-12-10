@@ -1,3 +1,16 @@
+### 0.21.8
+
+
+* README now shows how to fetch mulle-core, mulle-core-all-load, mulle-objc-runtime and mulle-objc-debug via CMake FetchContent
+
+
+
+* Point mulle-sde references to its documentation site instead of GitHub
+* Rename "Legacy Installation" heading to "Manual Installation"
+
+
+* `object_setClass` now reads the previous class through the internal isa accessor instead of the public `object_getClass` wrapper
+
 ### 0.21.7
 
 
