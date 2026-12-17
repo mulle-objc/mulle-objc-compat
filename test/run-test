@@ -161,6 +161,10 @@ main()
 
    shell_enable_nullglob
 
+   local count
+
+   count=0
+
    local flags
 
    flags="${debugflags}"
@@ -200,7 +204,13 @@ main()
                	                 "${linkcommand}" &&
    		eval_exekutor "LD_LIBRARY_PATH='${dependencydir}/${configuration}/lib:${dependencydir}/lib'" "./'${exename}'"
       ) || exit 1
+
+      count=$((count + 1))
    done
+
+   # Report the same summary line as mulle-test, so callers (and the release
+   # gate) can see that tests actually ran and all of them passed.
+   log_info "All ${platform} tests (${count}) passed successfully"
 }
 
 
